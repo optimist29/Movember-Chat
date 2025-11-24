@@ -130,14 +130,35 @@ const App: React.FC = () => {
               {isLoading ? <LoadingSpinner /> : <SendIcon />}
             </button>
           </form>
+
+          {/* Support Cause Section */}
+          <div className="mt-4 bg-white/5 border border-movember-yellow/30 rounded-xl p-4 text-center shadow-lg">
+            <h3 className="text-movember-yellow font-bold text-sm mb-2 flex items-center justify-center gap-2">
+              Support a Great Cause!
+            </h3>
+            <p className="text-xs text-gray-300 mb-3 leading-relaxed max-w-lg mx-auto">
+              This app was built for fun and to support Movember, an amazing charity tackling men's health on a global scale. Please consider donating to help make a difference.
+            </p>
+            <a 
+              href="https://movember.com/m/rpraveen?mc=6" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-movember-yellow text-movember-black px-4 py-2 rounded-lg text-xs font-bold hover:bg-yellow-400 transition-colors shadow-sm"
+            >
+              <span>Donate to Movember</span>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-3 h-3">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+          </div>
           
           {/* Disclaimer Footer */}
-          <div className="mt-3 text-center space-y-2">
+          <div className="mt-4 text-center space-y-2 border-t border-white/5 pt-2">
             <p className="text-[10px] md:text-xs text-gray-500 max-w-xl mx-auto leading-tight">
               <span className="font-bold text-movember-yellow">DISCLAIMER:</span> This chatbot is for educational purposes only and uses artificial intelligence. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for any medical concerns.
             </p>
             <p className="text-[10px] text-gray-600">
-              Built by <a href="https://praveen.aiapphub.dev/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-movember-yellow transition-colors underline">Praveen</a> using Google AI Studio and deployed using Google Cloud Run.
+              Built by <a href="https://praveen.aiapphub.dev/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-movember-yellow transition-colors underline">Praveen</a> using Google AI Studio. Powered by Gemini 3.
             </p>
           </div>
         </div>
